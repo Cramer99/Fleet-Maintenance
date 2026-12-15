@@ -10,14 +10,14 @@ An end-to-end fleet analytics and data pipeline solution that transforms raw rep
 ## Executive Summary
 
 Unscheduled fleet downtime and reactive repair expenses present significant operational drag for nationwide logistics operations. This project establishes an automated data pipeline and executive summary framework to:
-* **Monitor PM (Preventative Maintenance) Compliance** against an $85\%$ target.
-* **Quantify Total Downtime Financial Impact** by combining direct repair costs with unscheduled downtime revenue losses ($\$75/\text{hr}$ industry benchmark).
-* **Track Unscheduled Spend Ratios** to keep reactive breakdown expenses below $30\%$ of total maintenance spend.
+* **Monitor PM (Preventative Maintenance) Compliance** against an 85% target.
+* **Quantify Total Downtime Financial Impact** by combining direct repair costs with unscheduled downtime revenue losses ($75/hr industry benchmark).
+* **Track Unscheduled Spend Ratios** to keep reactive breakdown expenses below 30% of total maintenance spend.
 * **Analyze Vendor Lead Times & Regional Hub Performance** across 10 US logistics centers.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 [ Google Apps Script ] ➔ [ Google Sheets Data Warehouse ] ➔ [ Tableau Public Web Authoring ]
 * **Automation & ETL:** Google Apps Script (JavaScript ES6)
 * **Data Storage / Warehouse:** Google Sheets
@@ -25,7 +25,7 @@ Unscheduled fleet downtime and reactive repair expenses present significant oper
 
 ---
 
-## 📊 Core Business Logic & Metrics
+## Core Business Logic & Metrics
 
 | Metric Name | Formula / Logic | Target Benchmark |
 | :--- | :--- | :--- |
